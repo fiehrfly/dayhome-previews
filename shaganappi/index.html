@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#103b41" />
+<title>Shaganappi Family Day Home Agency | Licensed Family Day Home Agency in SW Calgary</title>
+<meta name="description" content="Shaganappi Family Day Home Agency — a licensed family day home agency offering safe, nurturing home-based child care in SW Calgary. Around $15/day with the Alberta Affordability Grant. Concept website preview." />
+<meta name="robots" content="noindex" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --primary:#0b8090;
+  --primary-deep:#076573;
+  --accent:#e6b53e;
+  --accent-deep:#c8932a;
+  --dark:#103b41;
+  --cream:#f4f6f4;
+  --cream-card:#ffffff;
+  --cream-deep:#e7efee;
+  --ink:#2c2a26;
+  --ink-soft:#5d574d;
+  --line:#d8e3e1;
+  --maxw:1140px;
+  --radius:22px; --radius-sm:14px;
+  --shadow:0 18px 48px -22px rgba(40,38,33,.45);
+  --shadow-sm:0 8px 24px -16px rgba(40,38,33,.5);
+  --font-display:"Fraunces",Georgia,serif;
+  --font-body:"Hanken Grotesk",-apple-system,BlinkMacSystemFont,sans-serif;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth; scroll-padding-top:120px;}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;} *{animation:none!important; transition:none!important;}}
+body{margin:0; font-family:var(--font-body); color:var(--ink); background:var(--cream);
+  line-height:1.6; font-size:17px; -webkit-font-smoothing:antialiased; overflow-x:hidden;
+  text-wrap:pretty; overflow-wrap:break-word;}
+h1,h2,h3,h4{font-family:var(--font-display); line-height:1.12; color:var(--dark); font-weight:600; margin:0 0 .5em; text-wrap:balance; overflow-wrap:normal;}
+h1{font-size:clamp(2.1rem,5vw,3.4rem); letter-spacing:-.01em;}
+h2{font-size:clamp(1.6rem,3.3vw,2.5rem);}
+h3{font-size:clamp(1.15rem,2vw,1.45rem);}
+p{margin:0 0 1rem;}
+a{color:var(--primary-deep); text-decoration:none;}
+a:hover{text-decoration:underline;}
+img{max-width:100%; display:block;}
+:focus-visible{outline:3px solid var(--accent); outline-offset:3px; border-radius:6px;}
+.container{max-width:var(--maxw); margin:0 auto; padding:0 24px;}
+.section{padding:clamp(54px,8vw,100px) 0; position:relative;}
+.eyebrow{font-family:var(--font-body); font-weight:700; font-size:.78rem; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--primary-deep); margin:0 0 .9rem; display:inline-block;}
+.lead{font-size:1.16rem; color:var(--ink-soft); max-width:48ch;}
+.center{text-align:center;} .center .lead{margin-left:auto; margin-right:auto;}
+.skip{position:absolute; left:-999px; top:0; background:var(--dark); color:#fff; padding:10px 16px; border-radius:0 0 10px 0; z-index:200;}
+.skip:focus{left:0;}
+
+/* Preview ribbon */
+.ribbon{background:var(--dark); color:#fff; font-size:.82rem; font-weight:600; text-align:center;
+  padding:8px 16px; letter-spacing:.01em;}
+.ribbon span{opacity:.92;}
+.ribbon b{color:var(--accent); font-weight:700;}
+
+/* Buttons */
+.btn{display:inline-flex; align-items:center; gap:.5rem; justify-content:center;
+  font-family:var(--font-body); font-weight:700; font-size:1rem; line-height:1;
+  padding:15px 26px; border-radius:999px; border:2px solid transparent; cursor:pointer;
+  transition:transform .18s ease, box-shadow .18s ease, background .18s ease; text-align:center;}
+.btn:hover{text-decoration:none; transform:translateY(-2px);}
+.btn-primary{background:linear-gradient(135deg,var(--primary),var(--primary-deep)); color:#fff;
+  box-shadow:0 12px 28px -12px color-mix(in srgb,var(--primary-deep) 80%,transparent);}
+.btn-accent{background:linear-gradient(135deg,var(--accent),var(--accent-deep)); color:#1f1c17;
+  box-shadow:0 12px 28px -14px color-mix(in srgb,var(--accent-deep) 85%,transparent);}
+.btn-light{background:#fff; color:var(--primary-deep); box-shadow:var(--shadow-sm);}
+.btn-ghost{background:transparent; border-color:currentColor;}
+
+/* Nav */
+.nav{position:sticky; top:0; z-index:60; width:100%; padding:16px 0; transition:padding .25s, background .25s, box-shadow .25s;}
+.nav.scrolled{background:color-mix(in srgb,var(--cream) 86%,transparent); backdrop-filter:saturate(140%) blur(12px);
+  box-shadow:0 6px 22px -18px rgba(40,38,33,.7); padding:9px 0;}
+.nav-inner{display:flex; align-items:center; justify-content:space-between; gap:18px;}
+.brand{display:flex; align-items:center; gap:12px; font-family:var(--font-display); font-weight:600; color:var(--dark); font-size:1.12rem;}
+.brand:hover{text-decoration:none;}
+.brand .mark{width:46px; height:46px; border-radius:13px; display:grid; place-items:center; color:#fff;
+  background:linear-gradient(135deg,var(--primary),var(--accent)); font-weight:700; font-size:1.25rem; flex:none; box-shadow:var(--shadow-sm);}
+.brand small{display:block; font-family:var(--font-body); font-size:.6rem; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-soft); font-weight:700;}
+.nav-links{display:flex; align-items:center; gap:4px; list-style:none; margin:0; padding:0;}
+.nav-links a{color:var(--ink); font-weight:600; font-size:.96rem; padding:9px 13px; border-radius:10px;}
+.nav-links a:hover{text-decoration:none; background:color-mix(in srgb,var(--primary) 12%,transparent);}
+.nav-toggle{display:none; background:none; border:0; cursor:pointer; padding:8px; color:var(--dark);}
+.nav-toggle svg{width:28px; height:28px;}
+
+/* Hero */
+.hero{position:relative; overflow:hidden; padding:clamp(36px,6vw,76px) 0 clamp(48px,7vw,90px);}
+.hero::before{content:""; position:absolute; inset:0; z-index:-2;
+  background:radial-gradient(70% 90% at 88% 0%, color-mix(in srgb,var(--accent) 22%,transparent), transparent 60%),
+             radial-gradient(60% 80% at 0% 100%, color-mix(in srgb,var(--primary) 16%,transparent), transparent 60%), var(--cream);}
+.hero-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:clamp(24px,4vw,56px); align-items:center;}
+.hero h1 .accent{color:var(--primary-deep);}
+.hero .lead{margin-top:.4rem;}
+.hero-cta{display:flex; flex-wrap:wrap; gap:12px; margin:26px 0 22px;}
+.chips{display:flex; flex-wrap:wrap; gap:8px; list-style:none; margin:0; padding:0;}
+.chips li{display:inline-flex; align-items:center; gap:7px; background:var(--cream-card); border:1px solid var(--line);
+  border-radius:999px; padding:8px 14px; font-size:.86rem; font-weight:600; color:var(--ink); box-shadow:var(--shadow-sm);}
+.chips svg{width:16px; height:16px; color:var(--primary-deep);}
+/* Hero art */
+.hero-art{position:relative; min-height:340px;}
+.photo-card{position:absolute; border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden; border:6px solid #fff;}
+.pc1{inset:0 18% 30% 0; background:linear-gradient(150deg,var(--primary),var(--primary-deep)); }
+.pc2{right:0; top:18%; width:54%; height:52%; background:linear-gradient(150deg,var(--accent),var(--accent-deep));}
+.pc3{left:14%; bottom:0; width:48%; height:40%; background:linear-gradient(150deg,var(--cream-deep),#fff);}
+.photo-card .ph{width:100%; height:100%; display:grid; place-items:center; font-size:2.6rem;}
+.pc3 .ph{color:var(--ink-soft); font-size:.78rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; text-align:center; padding:0 10px;}
+.blob{position:absolute; z-index:-1; width:120px; height:120px; border-radius:46% 54% 60% 40%/52% 40% 60% 48%;
+  background:color-mix(in srgb,var(--accent) 40%,transparent); top:-18px; right:8%; filter:blur(2px);}
+
+/* Trust strip */
+.trust{background:var(--dark); color:#fff;}
+.trust .grid{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; text-align:center;}
+.trust .stat b{font-family:var(--font-display); font-size:clamp(1.4rem,2.6vw,2rem); display:block; color:#fff;}
+.trust .stat span{font-size:.9rem; color:color-mix(in srgb,#fff 78%,transparent);}
+
+/* Cards / generic */
+.grid-3{display:grid; grid-template-columns:repeat(3,1fr); gap:22px;}
+.grid-2{display:grid; grid-template-columns:1fr 1fr; gap:clamp(24px,4vw,56px); align-items:center;}
+.card{background:var(--cream-card); border:1px solid var(--line); border-radius:var(--radius); padding:28px; box-shadow:var(--shadow-sm);}
+.card .ic{width:48px; height:48px; border-radius:13px; display:grid; place-items:center; margin-bottom:14px;
+  background:color-mix(in srgb,var(--primary) 14%,transparent); color:var(--primary-deep);}
+.card .ic svg{width:24px; height:24px;}
+.card p{margin-bottom:0; color:var(--ink-soft);}
+.soft{background:var(--cream-deep);}
+.ck{list-style:none; margin:14px 0 0; padding:0;}
+.ck li{display:flex; gap:10px; align-items:flex-start; margin-bottom:10px; color:var(--ink-soft);}
+.ck svg{width:20px; height:20px; color:var(--primary-deep); flex:none; margin-top:3px;}
+.steps{display:grid; grid-template-columns:repeat(3,1fr); gap:18px; counter-reset:s;}
+.step{background:var(--cream-card); border:1px solid var(--line); border-radius:var(--radius); padding:24px; position:relative;}
+.step .num{width:38px; height:38px; border-radius:50%; background:linear-gradient(135deg,var(--primary),var(--accent)); color:#fff;
+  font-family:var(--font-display); font-weight:700; display:grid; place-items:center; margin-bottom:12px;}
+.areas{display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; padding:0; list-style:none;}
+.areas li{background:var(--cream-card); border:1px solid var(--line); border-radius:999px; padding:6px 13px; font-size:.85rem; font-weight:600;}
+
+/* Contact */
+.cta-band{background:var(--dark); color:#fff;}
+.cta-band h2{color:#fff;} .cta-band .eyebrow{color:var(--accent);}
+.cta-grid{display:grid; grid-template-columns:1fr 1fr; gap:clamp(26px,4vw,56px); align-items:start;}
+.cta-band .lead{color:color-mix(in srgb,#fff 82%,transparent);}
+.contact-line{display:flex; align-items:center; gap:12px; margin:14px 0; font-size:1.05rem;}
+.contact-line svg{width:22px; height:22px; color:var(--accent); flex:none;}
+.contact-line a{color:#fff; font-weight:600;}
+.form{background:#fff; border-radius:var(--radius); padding:26px; box-shadow:var(--shadow);}
+.form label{display:block; font-weight:600; font-size:.9rem; color:var(--ink); margin:0 0 6px;}
+.field{margin-bottom:15px;}
+.form input,.form select,.form textarea{width:100%; font-family:inherit; font-size:1rem; padding:12px 14px;
+  border:1.5px solid var(--line); border-radius:12px; background:var(--cream); color:var(--ink);}
+.form textarea{min-height:96px; resize:vertical;}
+.form .row{display:flex; gap:12px;}
+.form .row>*{flex:1;}
+.form-note{font-size:.82rem; color:var(--ink-soft); margin-top:10px;}
+.form-ok{display:none; background:color-mix(in srgb,var(--primary) 12%,transparent); border:1px solid var(--primary);
+  color:var(--primary-deep); border-radius:12px; padding:12px 14px; margin-top:12px; font-weight:600;}
+
+/* Footer */
+.footer{background:#1c1a17; color:color-mix(in srgb,#fff 70%,transparent); padding:46px 0 30px; font-size:.92rem;}
+.footer .top{display:flex; flex-wrap:wrap; justify-content:space-between; gap:24px; align-items:center;}
+.footer .brand{color:#fff;} .footer .brand small{color:color-mix(in srgb,#fff 60%,transparent);}
+.footer a{color:color-mix(in srgb,#fff 82%,transparent);}
+.footer .credit{margin-top:26px; padding-top:18px; border-top:1px solid rgba(255,255,255,.12); font-size:.82rem;
+  display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between;}
+.footer .credit b{color:var(--accent);}
+
+@media (max-width:880px){
+  .hero-grid,.grid-2,.cta-grid{grid-template-columns:1fr;}
+  .hero-art{min-height:300px; margin-top:8px;}
+  .grid-3,.steps,.trust .grid{grid-template-columns:1fr 1fr;}
+  .nav-links{position:fixed; inset:0 0 0 auto; width:min(78vw,320px); flex-direction:column; align-items:stretch;
+    background:var(--cream); padding:90px 22px 22px; gap:6px; transform:translateX(100%); transition:transform .3s ease; box-shadow:var(--shadow);}
+  .nav-links.open{transform:translateX(0);}
+  .nav-links a{padding:13px 14px; font-size:1.05rem;}
+  .nav-toggle{display:block; z-index:70;}
+}
+@media (max-width:520px){ .grid-3,.steps,.trust .grid{grid-template-columns:1fr;} .form .row{flex-direction:column;} }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon"><span>&#10022; A website <b>concept preview</b> created for Shaganappi Family Day Home Agency &middot; designed by Marvin &middot; built like <b>onamrofamilycare.ca</b></span></div>
+
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="#top" aria-label="Shaganappi Family Day Home Agency home">
+      <span class="mark" aria-hidden="true">S</span>
+      <span>Shaganappi<small>Licensed Family Day Home Agency</small></span>
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#families">For Parents</a></li>
+        <li><a href="#educators">For Educators</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="btn btn-primary" href="#contact" style="padding:11px 20px;">Enquire now</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+<span id="top"></span>
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Trusted home-based child care since 1995</span>
+      <h1>Home-based child care in <span class="accent">SW Calgary</span>, trusted since 1995.</h1>
+      <p class="lead">Shaganappi Family Day Home Agency has been matching SW Calgary families with safe, nurturing, licensed day homes for nearly 30 years.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#families">I'm a parent</a>
+        <a class="btn btn-accent" href="#educators">I want to run a day home</a>
+      </div>
+      <ul class="chips">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>Licensed in Alberta</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg>Screened &amp; monitored</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M5 7h9a3 3 0 010 6H7"/></svg>About $15/day</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>Since 1995</li>
+      </ul>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <span class="blob"></span>
+      <div class="photo-card pc1"><div class="ph">&#129496;</div></div>
+      <div class="photo-card pc2"><div class="ph">&#127881;</div></div>
+      <div class="photo-card pc3"><div class="ph">Your photos<br>go here</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section trust" style="padding:clamp(34px,5vw,52px) 0;">
+  <div class="container">
+    <div class="grid">
+      <div class="stat"><b>Licensed</b><span>Approved by the Government of Alberta</span></div>
+      <div class="stat"><b>6&times;/year</b><span>Each home monitored, minimum</span></div>
+      <div class="stat"><b>Max 6</b><span>Children per home — small &amp; personal</span></div>
+      <div class="stat"><b>~$15/day</b><span>With the Affordability Grant</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="container grid-2">
+    <div>
+      <span class="eyebrow">About Shaganappi</span>
+      <h2>Three decades of caring for SW Calgary families</h2>
+      <p>Since 1995, Shaganappi Family Day Home Agency has supported home-based educators and the families who choose them across southwest Calgary. We&rsquo;re a licensed agency, which means every home we approve is screened, monitored and held to Alberta&rsquo;s Family Day Home Standards.</p>
+      <p>Whether you&rsquo;re a parent looking for warm, reliable care close to home, or someone who dreams of running their own day home, we&rsquo;re here to make it simple.</p>
+      <a class="btn btn-primary" href="#contact">Get in touch</a>
+    </div>
+    <div class="grid-2" style="grid-template-columns:1fr 1fr; gap:18px;">
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.5-7-10a7 7 0 0114 0c0 5.5-7 10-7 10z"/><circle cx="12" cy="11" r="2.4"/></svg></div><h3>Local &amp; nearby</h3><p>Home-based care right in SW Calgary.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg></div><h3>Safe &amp; screened</h3><p>Every educator screened to Alberta standards.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Flexible hours</h3><p>Care that fits real family schedules.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7M5 10v9h14v-9"/></svg></div><h3>Feels like home</h3><p>A small group in a warm, real home.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section soft" id="families">
+  <div class="container grid-2">
+    <div>
+      <span class="eyebrow">For families</span>
+      <h2>Care that feels like home — about $15 a day</h2>
+      <p>In a licensed day home, your child is one of a small group of up to six, with one consistent caregiver in a real home. With Alberta&rsquo;s Affordability Grant, full-time care is roughly <strong>$15/day</strong>.</p>
+      <ul class="ck">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg> Screened, monitored educators in SW Calgary</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg> Small groups, lots of one-on-one attention</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg> We help you understand funding &amp; the grant</li>
+      </ul>
+      <div class="hero-cta"><a class="btn btn-primary" href="#contact">Find a day home near you</a></div>
+    </div>
+    <div>
+      <span class="eyebrow">How it works</span>
+      <div class="steps" style="grid-template-columns:1fr;">
+        <div class="step"><span class="num">1</span><h3>Reach out</h3><p>Tell us your neighbourhood, your child&rsquo;s age, and the hours you need.</p></div>
+        <div class="step"><span class="num">2</span><h3>We match you</h3><p>We connect you with a screened educator near you and arrange a visit.</p></div>
+        <div class="step"><span class="num">3</span><h3>Settle in</h3><p>Start care with ongoing support from Shaganappi the whole way.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="educators">
+  <div class="container grid-2">
+    <div class="grid-2" style="grid-template-columns:1fr 1fr; gap:18px;">
+      <div class="card soft"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M5 7h9a3 3 0 010 6H7"/></svg></div><h3>Earn from home</h3><p>Run your own day home doing work that matters.</p></div>
+      <div class="card soft"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5l8 4 8-4v14"/></svg></div><h3>We handle paperwork</h3><p>Licensing, monitoring and admin — supported.</p></div>
+      <div class="card soft"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg></div><h3>Training &amp; guidance</h3><p>Help with ECE certification, every step.</p></div>
+      <div class="card soft"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg></div><h3>Real support</h3><p>A consultant in your corner, not just a checklist.</p></div>
+    </div>
+    <div>
+      <span class="eyebrow">For educators</span>
+      <h2>Run your own day home — we handle the hard parts</h2>
+      <p>Love working with children? Join Shaganappi as a licensed family day home educator. You provide the warm home; we handle screening, licensing, monitoring and ongoing support.</p>
+      <ul class="ck">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg> 18+, with a clear criminal-record &amp; vulnerable-sector check</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg> Three non-relative references</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg> We guide you to Level 1 ECE certification</li>
+      </ul>
+      <div class="hero-cta"><a class="btn btn-accent" href="#contact">Start or join a day home</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section soft" id="areas">
+  <div class="container center">
+    <span class="eyebrow">Where we serve</span>
+    <h2>Proudly serving SW Calgary</h2>
+    <p class="lead">We connect families and educators across the southwest communities of Calgary.</p>
+    <ul class="areas" style="justify-content:center; max-width:760px; margin-inline:auto;"><li>Glamorgan</li><li>Glendale</li><li>Killarney</li><li>Westgate</li><li>Rosscarrock</li><li>Shaganappi</li><li>Wildwood</li><li>Lakeview</li><li>North Glenmore</li><li>Currie</li><li>Signal Hill</li><li>Glenbrook</li></ul>
+  </div>
+</section>
+
+<section class="section cta-band" id="contact">
+  <div class="container cta-grid">
+    <div>
+      <span class="eyebrow">Get in touch</span>
+      <h2>Talk to Shaganappi today</h2>
+      <p class="lead">Looking for care, or thinking about opening your own day home? We&rsquo;d love to hear from you.</p>
+      <div class="contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-3 2a14 14 0 006 6l2-3 5 2v4a2 2 0 01-2 2A18 18 0 013 6a2 2 0 012-2z"/></svg><a href="tel:+14032213826">403-221-3826</a></div><div class="contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:sfdhagency@gmail.com">sfdhagency@gmail.com</a></div>
+    </div>
+    <form class="form" id="enquiryForm" novalidate>
+      <div class="field"><label for="f-name">Your name</label><input type="text" id="f-name" name="name" autocomplete="name" required /></div>
+      <div class="row">
+        <div class="field"><label for="f-email">Email</label><input type="email" id="f-email" name="email" autocomplete="email" required /></div>
+        <div class="field"><label for="f-phone">Phone</label><input type="tel" id="f-phone" name="phone" autocomplete="tel" /></div>
+      </div>
+      <div class="field"><label for="f-role">I&rsquo;m a&hellip;</label>
+        <select id="f-role" name="role"><option>Parent looking for care</option><option>Future day home educator</option><option>Other</option></select>
+      </div>
+      <div class="field"><label for="f-msg">Message</label><textarea id="f-msg" name="message" placeholder="Your neighbourhood, your child&rsquo;s age and the hours you need, or your questions about opening a day home&hellip;" required></textarea></div>
+      <button type="submit" class="btn btn-primary" style="width:100%;">Send enquiry</button>
+      <div class="form-ok" id="formOk" role="status">&#10003; On your live site, this lands in your inbox instantly. (This is a preview.)</div>
+      <p class="form-note">Preview only — on the real site this form emails you every enquiry automatically.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="top">
+      <a class="brand" href="#top"><span class="mark" aria-hidden="true">S</span><span style="color:#fff;">Shaganappi<small>Licensed Family Day Home Agency &middot; SW Calgary</small></span></a>
+      <div><a href="#families">For Parents</a> &nbsp;&middot;&nbsp; <a href="#educators">For Educators</a> &nbsp;&middot;&nbsp; <a href="#contact">Contact</a></div>
+    </div>
+    <div class="credit">
+      <span>&#10022; This is a website <b>concept</b> created for Shaganappi Family Day Home Agency by <b>Marvin</b> &mdash; designed in the style of onamrofamilycare.ca.</span>
+      <span>Not yet affiliated with Shaganappi Family Day Home Agency.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav');
+  var onScroll=function(){ nav.classList.toggle('scrolled', window.scrollY>20); };
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  var t=document.getElementById('navToggle'), l=document.getElementById('navLinks');
+  t.addEventListener('click', function(){ var o=l.classList.toggle('open'); t.setAttribute('aria-expanded', o); });
+  l.addEventListener('click', function(e){ if(e.target.tagName==='A'){ l.classList.remove('open'); t.setAttribute('aria-expanded','false'); } });
+  var f=document.getElementById('enquiryForm');
+  f.addEventListener('submit', function(e){ e.preventDefault(); if(!f.checkValidity()){ f.reportValidity(); return; } document.getElementById('formOk').style.display='block'; f.querySelector('button[type=submit]').textContent='Enquiry ready ✓'; });
+})();
+</script>
+</body>
+</html>
